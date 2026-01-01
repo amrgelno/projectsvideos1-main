@@ -1,0 +1,42 @@
+.videoContainer {
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 5rem;
+    gap: 2rem;
+}
+video{
+    border-radius: .5rem;
+}
+.videoMain {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.videoPageTitle{
+    font-size: 2rem;
+    font-weight: 500;
+}
+.videoItemTitle {
+    font-size: 1.7rem;
+    font-weight: 500;
+}
+.videoDesc {
+    font-size: 1.2rem;
+    color: #f4f4f4;
+}
+.videoVisitLink{
+    font-size: .8rem;
+    width: fit-content;
+    color: #fff;
+    border-radius: 1rem;
+    padding: .2rem 1rem;
+    background: #005279;
+}
+.videoContainerItem{
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 1px 2px 7px #00000026;
+    padding: 1.5rem;
+}

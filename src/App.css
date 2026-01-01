@@ -1,0 +1,117 @@
+@import "tailwindcss";
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+html{
+  scroll-behavior: smooth;
+}
+body{
+  background: linear-gradient(135deg, #0c0c0c 0%, #1a1a2e 15%, #16213e 35%, #0f3460 50%, #533a7d 70%, #8b5a8c 85%, #a0616a 100%);
+  background-repeat: no-repeat;
+}
+.CP {
+  padding: 4rem 8rem;
+}
+footer{
+  padding: 1rem;
+  font-weight: 500;
+  text-align: center;
+  color: #f2f2f2;
+  background: rgba(255, 255, 255, 0.2);
+}
+.glassBg{
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  box-shadow: 1px 2px 7px #00000026;
+}
+
+@media (max-width:1250px) {}
+@media (max-width:992px) {
+  .mainContainer {
+    padding: 2rem 2rem !important;
+  }
+  .heroContainer {
+    border-radius: 0 0 20px 20px;
+    margin: 0;
+    flex-direction: column-reverse;
+    height: auto;
+  }
+  .heroContainer img {
+    width: 100%;
+    height: auto;
+  }
+  .heroTitle {
+    font-size: 1.8rem;
+    font-weight: 600;
+  }
+  .heroDesc {
+    font-size: 1rem;
+  }
+  .heroLeft {
+    text-align: center;
+  }
+  .heroLeft,
+  .heroRight {
+    width: 100%;
+  }
+  .videoContainer {
+    flex-direction: column;
+  }
+  .videoMain {
+    width: 100%;
+    ;
+  }
+  .videoAside {
+    width: 100%;
+  }
+
+}
+@media (max-width:765px) {
+  .CP {
+    padding: 4rem;
+  }
+  nav{
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+  }
+  .mainLongContainer{
+    width: 45%;
+  }
+  .mainLongContainer .videoCardContainer{
+    width: 100%;
+  }
+  .mainShortsContainer_c .videoCardContainer{
+    width: calc(50% - 1rem);
+  }
+  .videoContainer{
+    padding: 2rem 3rem;
+  }
+  .videoPageTitle{
+    font-size: 1.5rem;
+  }
+  .videoDesc{
+    font-size: .8rem;
+  }
+}
+@media (max-width:576px) {
+  .mainContainer{
+    gap: 2rem;
+  }
+  .mainLongContainer{
+    width: 100%;
+  }
+  .mainLongContainer .videoCardContainer{
+    width: 100%;
+  }
+  .mainShortsContainer_c .videoCardContainer{
+    width: 100%;
+  }
+  .featureItem{
+    min-height: 80px;
+    font-size: .9rem;
+  }
+}
